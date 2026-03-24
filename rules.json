@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "priority": 1,
+    "action": {
+      "type": "modifyHeaders",
+      "requestHeaders": [
+        { "header": "Referer", "operation": "set", "value": "https://live.bilibili.com/" },
+        { "header": "Origin", "operation": "set", "value": "https://live.bilibili.com" }
+      ]
+    },
+    "condition": {
+      "requestDomains": ["bilivideo.com", "bilivideo.cn"],
+      "resourceTypes": ["xmlhttprequest", "media", "other"]
+    }
+  },
+  {
+    "id": 2,
+    "priority": 1,
+    "action": {
+      "type": "modifyHeaders",
+      "requestHeaders": [
+        { "header": "Referer", "operation": "set", "value": "https://live.bilibili.com/" },
+        { "header": "Origin", "operation": "set", "value": "https://live.bilibili.com" }
+      ]
+    },
+    "condition": {
+      "requestDomains": ["bilibili.com"],
+      "resourceTypes": ["xmlhttprequest", "media", "other"]
+    }
+  }
+]

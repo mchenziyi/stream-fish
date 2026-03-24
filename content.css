@@ -1,0 +1,39 @@
+.sf-highlight {
+  outline: 2px dashed #ff4757 !important;
+  outline-offset: -2px;
+  cursor: crosshair !important;
+}
+
+.sf-picking * {
+  cursor: crosshair !important;
+}
+
+.sf-stream-container {
+  position: relative !important;
+  overflow: hidden !important;
+  background: #000 !important;
+  background-image: none !important;
+}
+
+.sf-stream-container * {
+  visibility: hidden !important;
+}
+
+.sf-stream-container .sf-stream-iframe {
+  visibility: visible !important;
+}
+
+.sf-stream-iframe {
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  border: none !important;
+  display: block !important;
+  z-index: 2147483647 !important;
+}
+
+.sf-hidden .sf-stream-iframe {
+  display: none !important;
+}

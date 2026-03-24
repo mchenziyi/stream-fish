@@ -1,0 +1,47 @@
+{
+  "manifest_version": 3,
+  "name": "Stream Fish",
+  "description": "直播摸鱼插件 - 选取页面元素注入直播流",
+  "version": "2.1.0",
+  "icons": {},
+  "permissions": [
+    "declarativeNetRequest",
+    "activeTab",
+    "scripting",
+    "storage",
+    "tabs"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "referer_rules",
+        "enabled": true,
+        "path": "rules.json"
+      }
+    ]
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Stream Fish"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["player.html", "player.js", "lib/mpegts.min.js"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
